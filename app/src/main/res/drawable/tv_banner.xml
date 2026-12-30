@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#11151E"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#1B2232"
+        android:pathData="M14,14h292a14,14 0 0,1 14,14v124a14,14 0 0,1 -14,14h-292a14,14 0 0,1 -14,-14v-124a14,14 0 0,1 14,-14z" />
+    <!-- Green Play Circle -->
+    <path
+        android:fillColor="#92C980"
+        android:pathData="M56,90m-26,0a26,26 0 1,1 52,0a26,26 0 1,1 -52,0" />
+    <path
+        android:fillColor="#0D0F14"
+        android:pathData="M48,76L70,90L48,104Z" />
+    <!-- K -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M96,72h7v15l13,-15h9l-15,17l16,19h-9l-14,-17v17h-7z" />
+    <!-- I -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M129,72h7v36h-7z" />
+    <!-- N -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M143,72h7l14,23v-23h7v36h-7l-14,-23v23h-7z" />
+    <!-- O -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M192,72a14,18 0 1,0 0.1,0zM192,78a7,12 0 1,1 -0.1,0z" />
+    <!-- G -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M227,72c8,0 13,5 13,11h-7c0,-3 -2,-5 -6,-5c-5,0 -8,5 -8,12c0,7 3,12 8,12c4,0 7,-3 7,-7h-7v-6h14v19h-6v-3c-2,2 -5,4 -9,4c-9,0 -15,-7 -15,-19c0,-11 6,-18 16,-18z" />
+    <!-- O -->
+    <path
+        android:fillColor="#F3F5F9"
+        android:pathData="M260,72a14,18 0 1,0 0.1,0zM260,78a7,12 0 1,1 -0.1,0z" />
+    <!-- Gold TV subtitle pill -->
+    <path
+        android:fillColor="#F8D268"
+        android:pathData="M280,72h20v6h-6.5v30h-7v-30h-6.5z" />
+</vector>
