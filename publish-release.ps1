@@ -35,8 +35,13 @@ Copy-Item -Path $builtApk -Destination $latestFixedApk -Force
 Copy-Item -Path $builtApk -Destination "F:\Antigravity Projects\kinogo-tv\KinogoTV-v1.0.0.apk" -Force
 
 Write-Host "=== Публикация релиза $tag на GitHub (SeamoniaTools/kinogo-tv) ===" -ForegroundColor Green
-$existing = gh release view $tag --repo SeamoniaTools/kinogo-tv 2>$null
-if ($LASTEXITCODE -eq 0) {
+$prevPref = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
+gh release view $tag --repo SeamoniaTools/kinogo-tv >$null 2>&1
+$existsCode = $LASTEXITCODE
+$ErrorActionPreference = $prevPref
+
+if ($existsCode -eq 0) {
     gh release upload $tag $versionedApk $latestFixedApk --clobber --repo SeamoniaTools/kinogo-tv
 } else {
     gh release create $tag $versionedApk $latestFixedApk --title "Kinogo TV $tag" --notes $Notes --repo SeamoniaTools/kinogo-tv
